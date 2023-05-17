@@ -1,7 +1,7 @@
 Building:
+https://github.com/EdgeTX/edgetx/wiki/Build-Instructions-using-docker-and-Windows-10
 
 ```
-https://github.com/EdgeTX/edgetx/wiki/Build-Instructions-using-docker-and-Windows-10
 docker run --name="ETXDocker" -it --rm --mount src="$(pwd)",target="/src",type=bind ghcr.io/edgetx/edgetx-dev bash
 cd src
 mkdir -p build-output
